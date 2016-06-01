@@ -5,4 +5,4 @@
 
 1. Gas station
 
-The gas station event is triggered randomly in game when you are at a gas station you have the option of refueling 
+The gas station event is triggered randomly in game. When you are at a gas station you have the option of refueling 
